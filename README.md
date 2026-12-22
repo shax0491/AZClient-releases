@@ -1,33 +1,29 @@
 # AZ Client
 
-Android-клиент AmneziaWG 3.1: несколько профилей, автовыбор быстрого, автопереключение, раздельное туннелирование. APK в разделе Releases, обновление идёт из приложения (Настройки).
+Клиент AmneziaWG 3.1 / WireGuard / OpenVPN для Android, Android TV и Windows. Профили из .conf и .ovpn, автовыбор самого быстрого, автопереключение при сбое, раздельное туннелирование по приложениям и по доменным спискам. Внутри нет ни серверов, ни доменов, ни ключей: всё добавляете вы.
 
-## Скриншоты
+Скачать: раздел [Releases](../../releases). Релизы `vX.Y.Z` — Android (APK под arm64-v8a, armeabi-v7a, x86_64), `win-vX.Y.Z` — установщик для Windows. Обновление идёт из самого приложения (Настройки → О приложении).
 
-### Пустой старт: внутри нет ни серверов, ни доменов, ни ключей
-![Пустой старт: внутри нет ни серверов, ни доменов, ни ключей](screenshots/s1_empty.png)
+## Что умеет
 
-### Профили .conf (AmneziaWG 3.1) и .ovpn (OpenVPN)
-![Профили .conf (AmneziaWG 3.1) и .ovpn (OpenVPN)](screenshots/s2_profiles_added.png)
+- Профили: файлы `.conf` и `.ovpn`, из буфера, по ссылке; на Android TV ещё и с телефона или ПК по локальной сети (адрес и PIN на экране ТВ).
+- Автовыбор профиля по отклику, булавка «всегда первым», автопереключение, тихий замер без значка VPN и «точная проверка».
+- Приложения: все / все кроме выбранных / только выбранные.
+- Домены: готовые списки (заблокированные в РФ, Telegram, Discord, Meta, X, Cloudflare, российские сети мимо VPN) и свои, режим «всё, кроме мимо VPN».
+- Автотуннель по Wi-Fi: в доверенной сети VPN выключается сам.
+- Kill switch (Windows и Android).
 
-### Раздельное туннелирование по приложениям
-![Раздельное туннелирование по приложениям](screenshots/s3_apps.png)
+## Скриншоты (Android, планшет/Fold и Android TV)
 
-### Настройки и обновление
-![Настройки и обновление](screenshots/s4_settings.png)
+![Профили](screenshots/fold_profiles.png)
+![Приложения](screenshots/fold_apps.png)
+![Домены](screenshots/fold_domains.png)
+![Настройки](screenshots/fold_settings.png)
 
-### Подключение и проверка профилей
-![Подключение и проверка профилей](screenshots/s5_connecting.png)
+### Android TV
 
-### Подключено по AmneziaWG
-![Подключено по AmneziaWG](screenshots/s6_connected.png)
+![Подключено](screenshots/tv_connected.png)
+![Добавление профиля с телефона или ПК](screenshots/tv_add_from_phone.png)
+![Приложения на ТВ](screenshots/tv_apps.png)
 
-### Результаты замеров профилей
-![Результаты замеров профилей](screenshots/s7_profiles_measured.png)
-
-### Закреплённый профиль
-![Закреплённый профиль](screenshots/s8_pinned.png)
-
-### Подключено по OpenVPN со счётчиком трафика
-![Подключено по OpenVPN со счётчиком трафика](screenshots/s9_openvpn_connected.png)
-
+Скриншотов Windows-версии пока нет.
